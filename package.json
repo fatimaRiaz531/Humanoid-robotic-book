@@ -1,0 +1,56 @@
+{
+  "name": "ai-ml-technical-book",
+  "version": "1.0.0",
+  "description": "AI & Machine Learning: A Practical Guide for Developers",
+  "main": "docusaurus.config.js",
+  "scripts": {
+    "docusaurus": "docusaurus",
+    "start": "docusaurus start",
+    "build": "docusaurus build",
+    "deploy": "docusaurus deploy",
+    "clear": "docusaurus clear",
+    "serve": "docusaurus serve",
+    "swizzle": "docusaurus swizzle",
+    "write-translations": "docusaurus write-translations",
+    "write-heading-ids": "docusaurus write-heading-ids"
+  },
+  "keywords": [
+    "AI",
+    "Machine Learning",
+    "Deep Learning",
+    "LLM",
+    "Transformers",
+    "Neural Networks",
+    "Educational",
+    "Technical Book"
+  ],
+  "author": "AI Architect",
+  "license": "MIT",
+  "dependencies": {
+    "@docusaurus/core": "^3.0.0",
+    "@docusaurus/preset-classic": "^3.0.0",
+    "clsx": "^1.1.1",
+    "prism-react-renderer": "^2.1.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "rehype-katex": "^6.0.0",
+    "remark-math": "^5.1.1"
+  },
+  "devDependencies": {
+    "@docusaurus/types": "^3.0.0",
+    "@mdx-js/react": "^2.1.0"
+  },
+  "browserslist": {
+    "production": [
+      ">0.5%",
+      "last 2 versions",
+      "Firefox ESR",
+      "not dead"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
