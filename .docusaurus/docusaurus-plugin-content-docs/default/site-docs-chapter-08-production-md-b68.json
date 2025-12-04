@@ -1,0 +1,28 @@
+{
+  "id": "chapter-08-production",
+  "title": "Chapter 8 - Deploying ML Models to Production",
+  "description": "Reading Time Advanced",
+  "source": "@site/docs/chapter-08-production.md",
+  "sourceDirName": ".",
+  "slug": "/chapter-08-production",
+  "permalink": "/Humanoid-robotic-book/docs/chapter-08-production",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fatimaRiaz531/Humanoid-robotic-book/tree/master/docs/chapter-08-production.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "chapter-08-production",
+    "title": "Chapter 8 - Deploying ML Models to Production",
+    "sidebar_label": "Ch. 8 - Production Deployment"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Ch. 7 - Ethics & Safety",
+    "permalink": "/Humanoid-robotic-book/docs/chapter-07-ethics"
+  },
+  "next": {
+    "title": "Welcome",
+    "permalink": "/Humanoid-robotic-book/docs/intro"
+  }
+}

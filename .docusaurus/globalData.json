@@ -1,0 +1,78 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/Humanoid-robotic-book/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/Humanoid-robotic-book/docs",
+          "mainDocId": "chapter-01-intro-ai",
+          "docs": [
+            {
+              "id": "chapter-01-intro-ai",
+              "path": "/Humanoid-robotic-book/docs/chapter-01-intro-ai",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-02-neural-nets",
+              "path": "/Humanoid-robotic-book/docs/chapter-02-neural-nets",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-03-transformers",
+              "path": "/Humanoid-robotic-book/docs/chapter-03-transformers",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-04-finetuning",
+              "path": "/Humanoid-robotic-book/docs/chapter-04-finetuning",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-05-prompts",
+              "path": "/Humanoid-robotic-book/docs/chapter-05-prompts",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-06-frameworks",
+              "path": "/Humanoid-robotic-book/docs/chapter-06-frameworks",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-07-ethics",
+              "path": "/Humanoid-robotic-book/docs/chapter-07-ethics",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "chapter-08-production",
+              "path": "/Humanoid-robotic-book/docs/chapter-08-production",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/Humanoid-robotic-book/docs/intro",
+              "sidebar": "tutorialSidebar"
+            },
+            {
+              "id": "references",
+              "path": "/Humanoid-robotic-book/docs/references",
+              "sidebar": "tutorialSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "tutorialSidebar": {
+              "link": {
+                "path": "/Humanoid-robotic-book/docs/chapter-01-intro-ai",
+                "label": "Ch. 1 - Intro to AI/ML"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

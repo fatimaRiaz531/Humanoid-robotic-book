@@ -1,0 +1,28 @@
+{
+  "id": "chapter-04-finetuning",
+  "title": "Chapter 4 - Fine-Tuning Models for Custom Tasks",
+  "description": "Reading Time Intermediate to Advanced",
+  "source": "@site/docs/chapter-04-finetuning.md",
+  "sourceDirName": ".",
+  "slug": "/chapter-04-finetuning",
+  "permalink": "/Humanoid-robotic-book/docs/chapter-04-finetuning",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fatimaRiaz531/Humanoid-robotic-book/tree/master/docs/chapter-04-finetuning.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "chapter-04-finetuning",
+    "title": "Chapter 4 - Fine-Tuning Models for Custom Tasks",
+    "sidebar_label": "Ch. 4 - Fine-Tuning"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Ch. 3 - Transformers & LLMs",
+    "permalink": "/Humanoid-robotic-book/docs/chapter-03-transformers"
+  },
+  "next": {
+    "title": "Ch. 5 - Prompts & Best Practices",
+    "permalink": "/Humanoid-robotic-book/docs/chapter-05-prompts"
+  }
+}

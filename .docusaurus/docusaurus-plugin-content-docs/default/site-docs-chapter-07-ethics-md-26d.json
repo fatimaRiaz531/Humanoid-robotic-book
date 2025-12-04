@@ -1,0 +1,28 @@
+{
+  "id": "chapter-07-ethics",
+  "title": "Chapter 7 - Ethics, Safety & Responsible AI",
+  "description": "Reading Time Beginner to Intermediate",
+  "source": "@site/docs/chapter-07-ethics.md",
+  "sourceDirName": ".",
+  "slug": "/chapter-07-ethics",
+  "permalink": "/Humanoid-robotic-book/docs/chapter-07-ethics",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fatimaRiaz531/Humanoid-robotic-book/tree/master/docs/chapter-07-ethics.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "chapter-07-ethics",
+    "title": "Chapter 7 - Ethics, Safety & Responsible AI",
+    "sidebar_label": "Ch. 7 - Ethics & Safety"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Ch. 6 - Frameworks & Tools",
+    "permalink": "/Humanoid-robotic-book/docs/chapter-06-frameworks"
+  },
+  "next": {
+    "title": "Ch. 8 - Production Deployment",
+    "permalink": "/Humanoid-robotic-book/docs/chapter-08-production"
+  }
+}

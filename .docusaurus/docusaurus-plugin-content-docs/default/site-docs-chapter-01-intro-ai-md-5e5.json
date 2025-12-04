@@ -1,0 +1,24 @@
+{
+  "id": "chapter-01-intro-ai",
+  "title": "Chapter 1 - Introduction to AI & Machine Learning",
+  "description": "Reading Time Beginner",
+  "source": "@site/docs/chapter-01-intro-ai.md",
+  "sourceDirName": ".",
+  "slug": "/chapter-01-intro-ai",
+  "permalink": "/Humanoid-robotic-book/docs/chapter-01-intro-ai",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fatimaRiaz531/Humanoid-robotic-book/tree/master/docs/chapter-01-intro-ai.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "chapter-01-intro-ai",
+    "title": "Chapter 1 - Introduction to AI & Machine Learning",
+    "sidebar_label": "Ch. 1 - Intro to AI/ML"
+  },
+  "sidebar": "tutorialSidebar",
+  "next": {
+    "title": "Ch. 2 - Neural Networks",
+    "permalink": "/Humanoid-robotic-book/docs/chapter-02-neural-nets"
+  }
+}

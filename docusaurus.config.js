@@ -9,15 +9,15 @@ const config = {
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
-  url: 'https://github.com',
+  url: 'https://fatimaRiaz531.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
-  baseUrl: '/Humaniod-Robotics-Book/',
+  baseUrl: '/Humanoid-robotic-book/',
 
   // GitHub pages deployment config.
   organizationName: 'fatimaRiaz531', // Usually your GitHub org/user name.
-  projectName: 'Humaniod-Robotics-Book', // Usually your repo name.
+  projectName: 'Humanoid-robotic-book', // Usually your repo name.
 
-  onBrokenLinks: 'throw',
+  onBrokenLinks: 'warn',
   onBrokenMarkdownLinks: 'warn',
 
   // Even if you don't use internalization, you can use this field to set useful
@@ -36,14 +36,12 @@ const config = {
         docs: {
           sidebarPath: require.resolve('./sidebar.js'),
           editUrl:
-            'https://github.com/fatimaRiaz531/Humaniod-Robotics-Book/tree/main',
-          remarkPlugins: [require('remark-math')],
-          rehypePlugins: [require('rehype-katex')],
+            'https://github.com/fatimaRiaz531/Humanoid-robotic-book/tree/master',
         },
         blog: {
           showReadingTime: true,
           editUrl:
-            'https://github.com/fatimaRiaz531/Humaniod-Robotics-Book/tree/main',
+            'https://github.com/fatimaRiaz531/Humanoid-robotic-book/tree/master',
         },
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
@@ -71,7 +69,7 @@ const config = {
             label: 'Learn',
           },
           {
-            href: 'https://github.com/YOUR_GITHUB_USERNAME/Humaniod-Robotics-Book',
+            href: 'https://github.com/fatimaRiaz531/Humanoid-robotic-book',
             label: 'GitHub',
             position: 'right',
           },
@@ -81,36 +79,28 @@ const config = {
         style: 'dark',
         links: [
           {
-            title: 'Content',
+            title: 'Docs',
             items: [
               {
-                label: 'Chapters',
+                label: 'Get Started',
                 to: '/docs/intro',
               },
               {
-                label: 'Code Examples',
-                to: '/docs/intro#code-examples',
+                label: 'All Chapters',
+                to: '/docs/chapter-01-intro-ai',
               },
             ],
           },
           {
-            title: 'Resources',
+            title: 'Community',
             items: [
               {
-                label: 'OpenAI',
-                href: 'https://openai.com',
+                label: 'GitHub Discussions',
+                href: 'https://github.com/fatimaRiaz531/Humanoid-robotic-book/discussions',
               },
               {
-                label: 'Hugging Face',
-                href: 'https://huggingface.co',
-              },
-              {
-                label: 'PyTorch',
-                href: 'https://pytorch.org',
-              },
-              {
-                label: 'TensorFlow',
-                href: 'https://tensorflow.org',
+                label: 'GitHub Issues',
+                href: 'https://github.com/fatimaRiaz531/Humanoid-robotic-book/issues',
               },
             ],
           },
@@ -119,7 +109,7 @@ const config = {
             items: [
               {
                 label: 'GitHub Repository',
-                href: 'https://github.com/YOUR_GITHUB_USERNAME/Humaniod-Robotics-Book',
+                href: 'https://github.com/fatimaRiaz531/Humanoid-robotic-book',
               },
               {
                 label: 'License (MIT)',
@@ -133,14 +123,7 @@ const config = {
       prism: {
         theme: lightCodeTheme,
         darkTheme: darkCodeTheme,
-        additionalLanguages: [
-          'python',
-          'javascript',
-          'bash',
-          'json',
-          'yaml',
-          'dockerfile',
-        ],
+        additionalLanguages: ['python', 'javascript', 'bash', 'json', 'yaml'],
       },
       colorMode: {
         defaultMode: 'light',

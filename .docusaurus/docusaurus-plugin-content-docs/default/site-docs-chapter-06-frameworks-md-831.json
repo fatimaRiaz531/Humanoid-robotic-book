@@ -1,0 +1,28 @@
+{
+  "id": "chapter-06-frameworks",
+  "title": "Chapter 6 - Building AI Applications with Modern Frameworks",
+  "description": "Reading Time Intermediate to Advanced",
+  "source": "@site/docs/chapter-06-frameworks.md",
+  "sourceDirName": ".",
+  "slug": "/chapter-06-frameworks",
+  "permalink": "/Humanoid-robotic-book/docs/chapter-06-frameworks",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fatimaRiaz531/Humanoid-robotic-book/tree/master/docs/chapter-06-frameworks.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "chapter-06-frameworks",
+    "title": "Chapter 6 - Building AI Applications with Modern Frameworks",
+    "sidebar_label": "Ch. 6 - Frameworks & Tools"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Ch. 5 - Prompts & Best Practices",
+    "permalink": "/Humanoid-robotic-book/docs/chapter-05-prompts"
+  },
+  "next": {
+    "title": "Ch. 7 - Ethics & Safety",
+    "permalink": "/Humanoid-robotic-book/docs/chapter-07-ethics"
+  }
+}

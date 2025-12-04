@@ -1,0 +1,55 @@
+{
+  "/Humanoid-robotic-book/docs-73d": {
+    "__comp": "5e95c892",
+    "__context": {
+      "plugin": "aba21aa0"
+    }
+  },
+  "/Humanoid-robotic-book/docs-6fe": {
+    "__comp": "a7bd4aaa",
+    "__props": "d6193798"
+  },
+  "/Humanoid-robotic-book/docs-bb8": {
+    "__comp": "a94703ab"
+  },
+  "/Humanoid-robotic-book/docs/chapter-01-intro-ai-803": {
+    "__comp": "17896441",
+    "content": "5e5e332d"
+  },
+  "/Humanoid-robotic-book/docs/chapter-02-neural-nets-f91": {
+    "__comp": "17896441",
+    "content": "06129f2c"
+  },
+  "/Humanoid-robotic-book/docs/chapter-03-transformers-d28": {
+    "__comp": "17896441",
+    "content": "ce79f53a"
+  },
+  "/Humanoid-robotic-book/docs/chapter-04-finetuning-52e": {
+    "__comp": "17896441",
+    "content": "e352ffca"
+  },
+  "/Humanoid-robotic-book/docs/chapter-05-prompts-3e1": {
+    "__comp": "17896441",
+    "content": "767b288a"
+  },
+  "/Humanoid-robotic-book/docs/chapter-06-frameworks-30d": {
+    "__comp": "17896441",
+    "content": "831b9474"
+  },
+  "/Humanoid-robotic-book/docs/chapter-07-ethics-348": {
+    "__comp": "17896441",
+    "content": "26d809e2"
+  },
+  "/Humanoid-robotic-book/docs/chapter-08-production-6dc": {
+    "__comp": "17896441",
+    "content": "b6810169"
+  },
+  "/Humanoid-robotic-book/docs/intro-a6a": {
+    "__comp": "17896441",
+    "content": "0e384e19"
+  },
+  "/Humanoid-robotic-book/docs/references-2c0": {
+    "__comp": "17896441",
+    "content": "33a69f45"
+  }
+}

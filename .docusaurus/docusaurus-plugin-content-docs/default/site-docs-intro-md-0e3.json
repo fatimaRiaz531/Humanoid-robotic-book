@@ -1,0 +1,28 @@
+{
+  "id": "intro",
+  "title": "Introduction to this Book",
+  "description": "This is a complete, spec-driven technical book designed to teach artificial intelligence and machine learning concepts to developers and learners at all levels.",
+  "source": "@site/docs/intro.md",
+  "sourceDirName": ".",
+  "slug": "/intro",
+  "permalink": "/Humanoid-robotic-book/docs/intro",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fatimaRiaz531/Humanoid-robotic-book/tree/master/docs/intro.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "intro",
+    "title": "Introduction to this Book",
+    "sidebar_label": "Welcome"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Ch. 8 - Production Deployment",
+    "permalink": "/Humanoid-robotic-book/docs/chapter-08-production"
+  },
+  "next": {
+    "title": "References",
+    "permalink": "/Humanoid-robotic-book/docs/references"
+  }
+}

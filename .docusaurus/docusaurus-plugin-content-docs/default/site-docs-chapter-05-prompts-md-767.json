@@ -1,0 +1,28 @@
+{
+  "id": "chapter-05-prompts",
+  "title": "Chapter 5 - Prompt Engineering & LLM Best Practices",
+  "description": "Reading Time Beginner to Intermediate",
+  "source": "@site/docs/chapter-05-prompts.md",
+  "sourceDirName": ".",
+  "slug": "/chapter-05-prompts",
+  "permalink": "/Humanoid-robotic-book/docs/chapter-05-prompts",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fatimaRiaz531/Humanoid-robotic-book/tree/master/docs/chapter-05-prompts.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "chapter-05-prompts",
+    "title": "Chapter 5 - Prompt Engineering & LLM Best Practices",
+    "sidebar_label": "Ch. 5 - Prompts & Best Practices"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Ch. 4 - Fine-Tuning",
+    "permalink": "/Humanoid-robotic-book/docs/chapter-04-finetuning"
+  },
+  "next": {
+    "title": "Ch. 6 - Frameworks & Tools",
+    "permalink": "/Humanoid-robotic-book/docs/chapter-06-frameworks"
+  }
+}

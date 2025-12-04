@@ -1,0 +1,24 @@
+{
+  "id": "references",
+  "title": "Complete References",
+  "description": "This page consolidates all references cited throughout the book. Each reference includes a direct link and source information.",
+  "source": "@site/docs/references.md",
+  "sourceDirName": ".",
+  "slug": "/references",
+  "permalink": "/Humanoid-robotic-book/docs/references",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fatimaRiaz531/Humanoid-robotic-book/tree/master/docs/references.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "references",
+    "title": "Complete References",
+    "sidebar_label": "References"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Welcome",
+    "permalink": "/Humanoid-robotic-book/docs/intro"
+  }
+}

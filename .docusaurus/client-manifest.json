@@ -1,0 +1,259 @@
+{
+  "entrypoints": [
+    "main"
+  ],
+  "origins": {
+    "237": [
+      237
+    ],
+    "17896441": [
+      869,
+      401
+    ],
+    "main": [
+      354,
+      869,
+      792
+    ],
+    "runtime~main": [
+      792,
+      869,
+      354
+    ],
+    "06129f2c": [
+      424
+    ],
+    "0e384e19": [
+      976
+    ],
+    "26d809e2": [
+      791
+    ],
+    "33a69f45": [
+      868
+    ],
+    "5e5e332d": [
+      915
+    ],
+    "5e95c892": [
+      647
+    ],
+    "767b288a": [
+      324
+    ],
+    "831b9474": [
+      667
+    ],
+    "a7bd4aaa": [
+      98
+    ],
+    "a94703ab": [
+      869,
+      48
+    ],
+    "aba21aa0": [
+      742
+    ],
+    "b6810169": [
+      572
+    ],
+    "ce79f53a": [
+      460
+    ],
+    "d6193798": [
+      566
+    ],
+    "e352ffca": [
+      278
+    ],
+    "styles": [
+      48,
+      354,
+      401,
+      792,
+      869
+    ]
+  },
+  "assets": {
+    "48": {
+      "js": [
+        {
+          "file": "assets/js/a94703ab.b3d659c2.js",
+          "hash": "ef5c67773bf587ff",
+          "publicPath": "/Humanoid-robotic-book/assets/js/a94703ab.b3d659c2.js"
+        }
+      ]
+    },
+    "98": {
+      "js": [
+        {
+          "file": "assets/js/a7bd4aaa.7a0773ad.js",
+          "hash": "5b21bbb742f30579",
+          "publicPath": "/Humanoid-robotic-book/assets/js/a7bd4aaa.7a0773ad.js"
+        }
+      ]
+    },
+    "237": {
+      "js": [
+        {
+          "file": "assets/js/237.f4083878.js",
+          "hash": "b17c6751c0c3f590",
+          "publicPath": "/Humanoid-robotic-book/assets/js/237.f4083878.js"
+        }
+      ]
+    },
+    "278": {
+      "js": [
+        {
+          "file": "assets/js/e352ffca.79c8b7f7.js",
+          "hash": "5bbd6f96ff109880",
+          "publicPath": "/Humanoid-robotic-book/assets/js/e352ffca.79c8b7f7.js"
+        }
+      ]
+    },
+    "324": {
+      "js": [
+        {
+          "file": "assets/js/767b288a.1fbd400a.js",
+          "hash": "7fc8218ee530f193",
+          "publicPath": "/Humanoid-robotic-book/assets/js/767b288a.1fbd400a.js"
+        }
+      ]
+    },
+    "354": {
+      "js": [
+        {
+          "file": "assets/js/runtime~main.f0b514dd.js",
+          "hash": "4eb66b73b3e7d1ce",
+          "publicPath": "/Humanoid-robotic-book/assets/js/runtime~main.f0b514dd.js"
+        }
+      ]
+    },
+    "401": {
+      "js": [
+        {
+          "file": "assets/js/17896441.9fc8b8fe.js",
+          "hash": "1e607ac7efd61b56",
+          "publicPath": "/Humanoid-robotic-book/assets/js/17896441.9fc8b8fe.js"
+        }
+      ]
+    },
+    "424": {
+      "js": [
+        {
+          "file": "assets/js/06129f2c.dc0c0d1e.js",
+          "hash": "8aa3bb9c1ef2f9ac",
+          "publicPath": "/Humanoid-robotic-book/assets/js/06129f2c.dc0c0d1e.js"
+        }
+      ]
+    },
+    "460": {
+      "js": [
+        {
+          "file": "assets/js/ce79f53a.76b72a66.js",
+          "hash": "7d2de98e08d7421b",
+          "publicPath": "/Humanoid-robotic-book/assets/js/ce79f53a.76b72a66.js"
+        }
+      ]
+    },
+    "566": {
+      "js": [
+        {
+          "file": "assets/js/d6193798.f12bce5b.js",
+          "hash": "d234723f9bc8d653",
+          "publicPath": "/Humanoid-robotic-book/assets/js/d6193798.f12bce5b.js"
+        }
+      ]
+    },
+    "572": {
+      "js": [
+        {
+          "file": "assets/js/b6810169.8d81a588.js",
+          "hash": "0b3abccf0484e512",
+          "publicPath": "/Humanoid-robotic-book/assets/js/b6810169.8d81a588.js"
+        }
+      ]
+    },
+    "647": {
+      "js": [
+        {
+          "file": "assets/js/5e95c892.25852882.js",
+          "hash": "1250e42977199d99",
+          "publicPath": "/Humanoid-robotic-book/assets/js/5e95c892.25852882.js"
+        }
+      ]
+    },
+    "667": {
+      "js": [
+        {
+          "file": "assets/js/831b9474.8e2b691f.js",
+          "hash": "0fcfb462aa4d533e",
+          "publicPath": "/Humanoid-robotic-book/assets/js/831b9474.8e2b691f.js"
+        }
+      ]
+    },
+    "742": {
+      "js": [
+        {
+          "file": "assets/js/aba21aa0.ad68856a.js",
+          "hash": "bd4f692d5a2d368b",
+          "publicPath": "/Humanoid-robotic-book/assets/js/aba21aa0.ad68856a.js"
+        }
+      ]
+    },
+    "791": {
+      "js": [
+        {
+          "file": "assets/js/26d809e2.26af796a.js",
+          "hash": "54035587121991f1",
+          "publicPath": "/Humanoid-robotic-book/assets/js/26d809e2.26af796a.js"
+        }
+      ]
+    },
+    "792": {
+      "js": [
+        {
+          "file": "assets/js/main.cfd5aaad.js",
+          "hash": "03b919e9a4b2fa3c",
+          "publicPath": "/Humanoid-robotic-book/assets/js/main.cfd5aaad.js"
+        }
+      ]
+    },
+    "868": {
+      "js": [
+        {
+          "file": "assets/js/33a69f45.8d33c436.js",
+          "hash": "813788323a81f3d9",
+          "publicPath": "/Humanoid-robotic-book/assets/js/33a69f45.8d33c436.js"
+        }
+      ]
+    },
+    "869": {
+      "css": [
+        {
+          "file": "assets/css/styles.691911f3.css",
+          "hash": "460f4ea8a564aeff",
+          "publicPath": "/Humanoid-robotic-book/assets/css/styles.691911f3.css"
+        }
+      ]
+    },
+    "915": {
+      "js": [
+        {
+          "file": "assets/js/5e5e332d.bbe2e271.js",
+          "hash": "68feea5b9c6cfe5b",
+          "publicPath": "/Humanoid-robotic-book/assets/js/5e5e332d.bbe2e271.js"
+        }
+      ]
+    },
+    "976": {
+      "js": [
+        {
+          "file": "assets/js/0e384e19.d629ae03.js",
+          "hash": "a1f5e45ca34cca70",
+          "publicPath": "/Humanoid-robotic-book/assets/js/0e384e19.d629ae03.js"
+        }
+      ]
+    }
+  }
+}

@@ -85,13 +85,13 @@ Result: Good baseline, but less customization
 
 **When to use each:**
 
-| Situation                                        | Strategy                         | Why                         |
-| ------------------------------------------------ | -------------------------------- | --------------------------- |
-| Large dataset (>100k examples)                   | Fine-tuning                      | Have enough data to retrain |
-| Small dataset (<5k examples)                     | Feature extraction               | Avoid overfitting           |
-| Similar domain (e.g., tweets trained on Twitter) | Fine-tuning                      | Domain matches              |
-| Very different domain                            | Feature extraction + fine-tuning | Start conservative          |
-| Limited compute                                  | Feature extraction               | It's fast                   |
+| Situation                      | Strategy                         | Why                         |
+| ------------------------------ | -------------------------------- | --------------------------- |
+| Large dataset (100k+ examples) | Fine-tuning                      | Have enough data to retrain |
+| Small dataset (less than 5k)   | Feature extraction               | Avoid overfitting           |
+| Similar domain                 | Fine-tuning                      | Domain matches              |
+| Very different domain          | Feature extraction + fine-tuning | Start conservative          |
+| Limited compute                | Feature extraction               | It's fast                   |
 
 ---
 

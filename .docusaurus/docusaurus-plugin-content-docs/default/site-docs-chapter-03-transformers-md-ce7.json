@@ -1,0 +1,28 @@
+{
+  "id": "chapter-03-transformers",
+  "title": "Chapter 3 - Transformers & Large Language Models",
+  "description": "Reading Time Intermediate",
+  "source": "@site/docs/chapter-03-transformers.md",
+  "sourceDirName": ".",
+  "slug": "/chapter-03-transformers",
+  "permalink": "/Humanoid-robotic-book/docs/chapter-03-transformers",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/fatimaRiaz531/Humanoid-robotic-book/tree/master/docs/chapter-03-transformers.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "id": "chapter-03-transformers",
+    "title": "Chapter 3 - Transformers & Large Language Models",
+    "sidebar_label": "Ch. 3 - Transformers & LLMs"
+  },
+  "sidebar": "tutorialSidebar",
+  "previous": {
+    "title": "Ch. 2 - Neural Networks",
+    "permalink": "/Humanoid-robotic-book/docs/chapter-02-neural-nets"
+  },
+  "next": {
+    "title": "Ch. 4 - Fine-Tuning",
+    "permalink": "/Humanoid-robotic-book/docs/chapter-04-finetuning"
+  }
+}

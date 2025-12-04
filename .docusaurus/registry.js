@@ -1,0 +1,17 @@
+export default {
+  "06129f2c": [() => import(/* webpackChunkName: "06129f2c" */ "@site/docs/chapter-02-neural-nets.md"), "@site/docs/chapter-02-neural-nets.md", require.resolveWeak("@site/docs/chapter-02-neural-nets.md")],
+  "0e384e19": [() => import(/* webpackChunkName: "0e384e19" */ "@site/docs/intro.md"), "@site/docs/intro.md", require.resolveWeak("@site/docs/intro.md")],
+  "17896441": [() => import(/* webpackChunkName: "17896441" */ "@theme/DocItem"), "@theme/DocItem", require.resolveWeak("@theme/DocItem")],
+  "26d809e2": [() => import(/* webpackChunkName: "26d809e2" */ "@site/docs/chapter-07-ethics.md"), "@site/docs/chapter-07-ethics.md", require.resolveWeak("@site/docs/chapter-07-ethics.md")],
+  "33a69f45": [() => import(/* webpackChunkName: "33a69f45" */ "@site/docs/references.md"), "@site/docs/references.md", require.resolveWeak("@site/docs/references.md")],
+  "5e5e332d": [() => import(/* webpackChunkName: "5e5e332d" */ "@site/docs/chapter-01-intro-ai.md"), "@site/docs/chapter-01-intro-ai.md", require.resolveWeak("@site/docs/chapter-01-intro-ai.md")],
+  "5e95c892": [() => import(/* webpackChunkName: "5e95c892" */ "@theme/DocsRoot"), "@theme/DocsRoot", require.resolveWeak("@theme/DocsRoot")],
+  "767b288a": [() => import(/* webpackChunkName: "767b288a" */ "@site/docs/chapter-05-prompts.md"), "@site/docs/chapter-05-prompts.md", require.resolveWeak("@site/docs/chapter-05-prompts.md")],
+  "831b9474": [() => import(/* webpackChunkName: "831b9474" */ "@site/docs/chapter-06-frameworks.md"), "@site/docs/chapter-06-frameworks.md", require.resolveWeak("@site/docs/chapter-06-frameworks.md")],
+  "a7bd4aaa": [() => import(/* webpackChunkName: "a7bd4aaa" */ "@theme/DocVersionRoot"), "@theme/DocVersionRoot", require.resolveWeak("@theme/DocVersionRoot")],
+  "a94703ab": [() => import(/* webpackChunkName: "a94703ab" */ "@theme/DocRoot"), "@theme/DocRoot", require.resolveWeak("@theme/DocRoot")],
+  "aba21aa0": [() => import(/* webpackChunkName: "aba21aa0" */ "@generated/docusaurus-plugin-content-docs/default/__plugin.json"), "@generated/docusaurus-plugin-content-docs/default/__plugin.json", require.resolveWeak("@generated/docusaurus-plugin-content-docs/default/__plugin.json")],
+  "b6810169": [() => import(/* webpackChunkName: "b6810169" */ "@site/docs/chapter-08-production.md"), "@site/docs/chapter-08-production.md", require.resolveWeak("@site/docs/chapter-08-production.md")],
+  "ce79f53a": [() => import(/* webpackChunkName: "ce79f53a" */ "@site/docs/chapter-03-transformers.md"), "@site/docs/chapter-03-transformers.md", require.resolveWeak("@site/docs/chapter-03-transformers.md")],
+  "d6193798": [() => import(/* webpackChunkName: "d6193798" */ "@generated/docusaurus-plugin-content-docs/default/p/humanoid-robotic-book-docs-784.json"), "@generated/docusaurus-plugin-content-docs/default/p/humanoid-robotic-book-docs-784.json", require.resolveWeak("@generated/docusaurus-plugin-content-docs/default/p/humanoid-robotic-book-docs-784.json")],
+  "e352ffca": [() => import(/* webpackChunkName: "e352ffca" */ "@site/docs/chapter-04-finetuning.md"), "@site/docs/chapter-04-finetuning.md", require.resolveWeak("@site/docs/chapter-04-finetuning.md")],};
